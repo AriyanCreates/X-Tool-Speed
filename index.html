@@ -158,7 +158,7 @@
 
     // 4) Total
     const down = parseFloat(els.downMbps.textContent) || 0;
-    const total = upMbps ? (down + upMbps) / 2 : down; // fast.com style emphasizes download
+    const total = upMbps ? (down + upMbps) / 2 : down;
     setNum(els.totalSpeed, total.toFixed(1), 'Mbps');
     els.status.textContent = 'Done';
     els.overallProg.value = 100;
